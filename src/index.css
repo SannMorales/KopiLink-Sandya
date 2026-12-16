@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography from Kopi Link Figma PROTOTYPE (Poppins headings + Inter body) */
+  --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Exact Kopi Link Design System Color Tokens (Figma 2MlW6agivki54PGkBCuqyu) */
+  --color-primary-50: #F6EEE7;
+  --color-primary-100: #E8D5C4;
+  --color-primary-200: #D4B598;
+  --color-primary-300: #B88B64;
+  --color-primary-400: #8A5A3B;
+  --color-primary-500: #6F452B;
+  --color-primary-600: #543320;
+  --color-primary-700: #3A2316;
+  --color-primary-800: #22130C;
+  --color-primary-900: #14110F;
+
+  --color-secondary-50: #FFF6DF;
+  --color-secondary-100: #FDE7B3;
+  --color-secondary-200: #F9D37B;
+  --color-secondary-300: #F2BC48;
+  --color-secondary-400: #E6A520;
+  --color-secondary-500: #C4880F;
+  --color-secondary-600: #946308;
+  --color-secondary-700: #654305;
+
+  --color-success-50: #DDF3E4;
+  --color-success-500: #1B7F45;
+  --color-success-700: #114D2C;
+
+  --color-danger-50: #FDE4E1;
+  --color-danger-500: #B52A1F;
+  --color-danger-700: #8F2018;
+
+  --color-cream: #F8F5F2;
+  --color-surface: #FFFFFF;
+  --color-border: #E9E4DF;
+  --color-border-strong: #CFC7BF;
+  --color-muted: #6B625B;
+  --color-body: #4A433E;
+  --color-ink: #14110F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-body);
+    background-color: var(--color-cream);
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    background-image:
+      linear-gradient(rgba(111, 69, 43, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(111, 69, 43, 0.055) 1px, transparent 1px);
+    background-size: 40px 40px;
+    color: var(--color-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: var(--color-ink);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+}
+
+/* Custom scrollbar matching Kopi Link warm espresso palette */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f5f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #cfc7bf;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6f452b;
+}
+
+/* Reusable Kopi Link + Gonceng-structured component helpers */
+.kl-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 4.2vw, 2.85rem);
+  font-weight: 800;
+  color: #3a2316;
+  text-align: center;
+  position: relative;
+}
+
+.kl-section-title::after {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 5px;
+  background: linear-gradient(90deg, #6f452b 0%, #e6a520 100%);
+  margin: 0.7rem auto 0;
+  border-radius: 999px;
+}
+
+.kl-section-title-dark {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 4.2vw, 2.85rem);
+  font-weight: 800;
+  color: #ffffff;
+  text-align: center;
+  position: relative;
+}
+
+.kl-section-title-dark::after {
+  content: "";
+  display: block;
+  width: 76px;
+  height: 5px;
+  background: linear-gradient(90deg, #e6a520 0%, #fde7b3 100%);
+  margin: 0.7rem auto 0;
+  border-radius: 999px;
+}
+
+.kl-card {
+  background: #ffffff;
+  border: 1px solid #e9e4df;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px -12px rgba(58, 35, 22, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.kl-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -14px rgba(58, 35, 22, 0.14);
+  border-color: #d4b598;
+}
+
+.kl-btn-primary {
+  font-family: var(--font-heading);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #6f452b;
+  color: #ffffff;
+  padding: 0.875rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 24px -8px rgba(111, 69, 43, 0.45);
+}
+
+.kl-btn-primary:hover {
+  background-color: #543320;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -8px rgba(58, 35, 22, 0.5);
+}
+
+.kl-btn-secondary {
+  font-family: var(--font-heading);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #e6a520;
+  color: #22130c;
+  padding: 0.875rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 24px -8px rgba(230, 165, 32, 0.45);
+}
+
+.kl-btn-secondary:hover {
+  background-color: #f2bc48;
+  transform: translateY(-2px);
+}
+
+.kl-btn-glass {
+  font-family: var(--font-heading);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(232, 213, 196, 0.3);
+  color: #ffffff;
+  padding: 0.875rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.kl-btn-glass:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: #fde7b3;
+  transform: translateY(-2px);
+}
+
+.kl-phone-frame {
+  aspect-ratio: 9 / 19.5;
+  background-color: #14110f;
+  border: 5px solid #3a2316;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 24px 50px -12px rgba(20, 17, 15, 0.55);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

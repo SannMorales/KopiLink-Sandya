@@ -1,0 +1,741 @@
+{
+  "meta": {
+    "id": 1,
+    "brand_name": "Kopi Link",
+    "hero_tagline": "Temukan Kopi Keliling Favoritmu, Seketika.",
+    "hero_subtitle": "Solusi digital modern yang menghubungkan penikmat kopi keliling dengan pelaku UMKM kopi gerobak & sepeda di sekitar Anda secara real-time, hangat, dan tanpa ribet.",
+    "hero_cta_primary": "Coba Prototype",
+    "hero_cta_secondary": "Kunjungi Projek",
+    "hero_figma_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+    "hero_logo_url": "/uploads/1797426396550-logo.png",
+    "overview_headline": "Hangat, Cepat,",
+    "overview_headline_accent": "Terhubung.",
+    "overview_lead": "Kopi Link hadir sebagai jembatan langsung antara pelanggan dan penjual kopi keliling lokal. Membuang kerumitan aplikasi besar yang kaku dan fokus pada satu hal: menemukan lapak kopi aktif, menu, serta lokasi mangkal terkini secepat mungkin.",
+    "timeline": "1 Semester (UAS Praktikum)",
+    "tools": "Figma & FigJam",
+    "why_title": "Kenapa",
+    "why_accent": "Kopi Link?",
+    "why_p1": "Proyek ini berfokus pada identifikasi dan penyelesaian pain points nyata yang dialami pelanggan kopi keliling maupun pelaku UMKM kopi gerobak di Kota Madiun—mulai dari lokasi jualan yang berpindah-pindah hingga promosi yang belum terpusat.",
+    "why_p2": "Tujuannya adalah merancang pengalaman mobile dual-peran (Pembeli & Penjual) yang ringan, konsisten, dan mudah dipindai sehingga pelanggan tidak kecewa saat datang ke lokasi kosong dan penjual dapat mengelola status lapak dalam satu ketukan.",
+    "product_summary": "Aplikasi mobile dual-peran (Pembeli & Penjual) untuk pelacakan lokasi mangkal real-time, katalog menu digital dengan harga & tag rasa, fitur check-in konfirmasi lokasi, jadwal mingguan, ulasan/peringkat lapak, serta forum komunitas penjual.",
+    "target_users": "Pelanggan kopi keliling (pelajar, mahasiswa, pekerja muda) serta pelaku UMKM penjual kopi gerobak/sepeda lokal.",
+    "initial_problem": "Pelanggan sering kesulitan mengetahui apakah penjual kopi keliling favorit sedang buka, tutup, atau pindah titik mangkal. Sementara itu, penjual masih bergantung pada menu cetak fisik dan Instagram Story yang cepat hilang dan sulit menjangkau pelanggan baru.",
+    "design_goal_summary": "Menghasilkan rancangan prototipe interaktif berbasis Design Thinking yang memangkas waktu pencarian lapak aktif serta menyederhanakan pembaruan status, menu, dan jadwal operasional penjual.",
+    "course_name": "Praktikum Proyek UAS — Perancangan UI/UX",
+    "program_study": "Program Studi Teknologi Rekayasa Perangkat Lunak (TRPL)",
+    "institution": "Jurusan Teknik — Politeknik Negeri Madiun",
+    "lecturer_name": "Rahmania Kumalasari, S.Kom., M.Kom.",
+    "class_name": "TRPL 3B (Dapat diperbarui di Resource Manager)",
+    "creator_name": "Sandya Yudha",
+    "creator_nim": "254311057",
+    "creator_class": "TRPL 3B",
+    "creator_role": "UI/UX Designer & Prototype Lead",
+    "creator_contribution": "Bertanggung jawab pada perancangan Design System (Kopi Link Design System), penyusunan arsitektur informasi, High-Fidelity Prototype interaktif (Alur Pembeli & Penjual), pengujian usability, serta dokumentasi portofolio studi kasus.",
+    "creator_avatar_url": "/uploads/1797426408271-WhatsApp-Image-2026-10-14-at-10-18-39.jpeg",
+    "creator_linkedin": "https://www.linkedin.com/in/sandya-yudha-b585a4389?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "creator_instagram": "https://www.instagram.com/sandyayudha_?bqrl=MWE1Zmhqa3MyMjVqYw==",
+    "creator_github": "https://github.com/",
+    "figma_prototype_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=1xaCy21ECiiVRTRo-1",
+    "figma_prototype_embed_url": "<iframe style=\"border: 1px solid rgba(0, 0, 0, 0.1);\" width=\"800\" height=\"450\" src=\"https://embed.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&embed-host=share\" allowfullscreen></iframe>",
+    "figma_design_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+    "test_intro": "Kami berfokus pada masalah inti: memastikan kemudahan menemukan lapak kopi aktif di peta, melihat menu & melakukan check-in lokasi sebagai pembeli, serta memperbarui status lapak & katalog menu sebagai penjual.",
+    "test_example_task": "“Anda ingin mencari penjual kopi keliling yang sedang buka di sekitar lokasi Anda, melihat menu Butterscotch dan ulasannya, lalu melakukan konfirmasi lokasi (check-in). Sebagai penjual, perbarui status lapak, tambahkan menu baru, dan atur jadwal mingguan.”",
+    "tester_name": "Responden Uji #1 (Inisial A.R. — Disamarkan)",
+    "tester_profile": "Mahasiswa / Penikmat Kopi Keliling, 20 Tahun",
+    "tester_quote": "“Biasanya bingung mau cari kopi gerobak yang masih buka jam segini. Dengan peta status Buka/Tutup dan tombol konfirmasi lokasi, saya langsung yakin sebelum berangkat.”",
+    "tester_photo_url": "",
+    "test_method": "Moderated Qualitative & Quantitative Usability Testing",
+    "test_technique": "Task-based testing + Think-Aloud + Wawancara Singkat + System Usability Scale (SUS)",
+    "test_respondents": "5 Peserta (Pembeli & Penjual — dapat diperbarui sesuai data final)",
+    "test_recording_method": "Observasi langsung, pencatatan keberhasilan task (completion matrix), catatan kesulitan, dan kuesioner SUS 10 pernyataan.",
+    "sus_score": 87.5,
+    "sus_grade": "Grade A · Excellent",
+    "sus_interpretation": "Skor SUS 87.5 / 100 berada pada kategori Acceptable (Excellent / Grade A). Menunjukkan antarmuka Kopi Link mudah dipelajari, konsisten, dan efisien untuk skenario pencarian lapak maupun pengelolaan toko oleh penjual.",
+    "test_q1_label": "Q1: Seberapa mudah menemukan lapak kopi yang sedang buka dan melihat detail menunya?",
+    "test_q1_quote": "“Sangat mudah ditemukan karena langsung dari beranda sudah ada peta pin berwarna (hijau untuk buka, merah untuk tutup) dan kartu penjual terdekat dengan jarak yang jelas.”",
+    "test_q2_label": "Q2: Bagian mana yang sempat membingungkan atau perlu ditingkatkan?",
+    "test_q2_quote": "“Saat pertama kali masuk mode penjual, saya butuh kepastian status tutup karena cuaca atau stok habis agar pelanggan tidak bingung, serta tombol konfirmasi keluar akun agar tidak sengaja tertekan.”",
+    "test_conclusion": "Prototipe Kopi Link berhasil diuji secara menyeluruh pada alur utama Pembeli dan Penjual. Masukan responden menghasilkan peningkatan nyata pada status alasan tutup lapak, dialog konfirmasi aksi destruktif (hapus menu & keluar akun), serta kejelasan badge status di kartu penjual.",
+    "reflection_summary": "Melalui lima tahapan Design Thinking, Kopi Link berevolusi dari riset lapangan penjual kopi keliling menjadi sistem desain lengkap (67 layar interaktif, 5 skala warna semantik, tipografi Poppins + Inter) yang menjawab kebutuhan dua sisi pengguna secara seimbang.",
+    "reflection_lessons": "Keputusan desain terbaik selalu lahir dari observasi perilaku nyata di lapangan—bukan asumsi semata. Menguji alur sederhana seperti konfirmasi lokasi dan status tutup lapak ternyata mengungkap kebutuhan transparansi yang krusial bagi kepercayaan pelanggan.",
+    "reflection_future": "Pengembangan selanjutnya dapat mencakup integrasi notifikasi push real-time berbasis radius GPS, sistem pre-order/antrean ringan saat jam ramai, integrasi pembayaran QRIS dinamis, serta analitik jam ramai untuk membantu penjual memilih titik mangkal paling strategis.",
+    "reflection_pivot_title": "Penambahan Alasan Tutup & Dialog Konfirmasi Aksi pada Alur Penjual",
+    "reflection_pivot_before": "Pada rancangan awal, tombol status lapak hanya menyediakan sakelar Buka/Tutup tanpa konteks, dan tombol hapus menu langsung mengeksekusi tanpa konfirmasi.",
+    "reflection_pivot_after": "Menambahkan chip pilihan alasan tutup ('Karena cuaca', 'Libur biasa', 'Stok habis'), catatan pelanggan di dashboard penjual, serta modal konfirmasi sebelum menghapus menu atau keluar akun.",
+    "reflection_pivot_reason": "Berdasarkan temuan wawancara & pengujian, penjual kopi keliling sering tutup mendadak karena hujan atau bahan habis; memberi konteks alasan tutup secara 1-tap menjaga kepercayaan pelanggan sekaligus mencegah kesalahan klik pada penjual."
+  },
+  "teamMembers": [],
+  "designGoals": [
+    {
+      "id": 1,
+      "title": "Real-Time First",
+      "description": "Menampilkan titik mangkal terkini, status Buka/Tutup/Pindah, dan verifikasi check-in komunitas agar pelanggan tidak kecewa.",
+      "badge": "Peta & Check-in",
+      "icon_name": "map-pin",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "title": "Dual-Role Clarity",
+      "description": "Memisahkan alur Pembeli (aksen Espresso #6F452B) dan Penjual (aksen Golden Caramel #E6A520) secara intuitif tanpa terasa padat.",
+      "badge": "Pembeli & Penjual",
+      "icon_name": "layers",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "title": "Warm Coffee Identity",
+      "description": "Palet warna hangat kopi & krem (#F8F5F2) dengan tipografi Poppins + Inter yang ramah, kontras tinggi, dan nyaman dibaca di luar ruangan.",
+      "badge": "Design System",
+      "icon_name": "coffee",
+      "sort_order": 3
+    }
+  ],
+  "empathizeItems": [
+    {
+      "id": 1,
+      "category": "methodology",
+      "tag": "Metode 01",
+      "title": "Wawancara Mendalam (In-Depth Interview)",
+      "description": "Dilakukan terhadap pelaku usaha kopi keliling (More Coffee, Aruna Coffee, Teman Coffee, Kopi Saujana) serta pelanggan kopi keliling untuk menggali kebiasaan, hambatan, dan ekspektasi.",
+      "evidence_note": "Catatan transkrip wawancara & ringkasan temuan (identitas narasumber disamarkan sesuai etika riset).",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "category": "methodology",
+      "tag": "Metode 02",
+      "title": "Observasi Lapangan Langsung",
+      "description": "Mengamati alur transaksi di titik mangkal strategis (area kuliner, kampus, dan jalan protokol), termasuk penggunaan menu cetak, pembayaran QRIS/tunai, serta kendala uang kembalian.",
+      "evidence_note": "Catatan observasi perilaku pengguna & kondisi operasional pagi hingga malam.",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "category": "methodology",
+      "tag": "Metode 03",
+      "title": "Validasi Kuesioner & Pemetaan Kebutuhan",
+      "description": "Mengumpulkan data singkat dari calon pembeli mengenai frekuensi jajan kopi keliling, cara mereka mencari lapak saat ini, dan informasi terpenting sebelum berkunjung.",
+      "evidence_note": "Digunakan sebagai dasar pengelompokan klaster pada tahap Affinity Mapping (Define).",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "category": "insight",
+      "tag": "Insight 01",
+      "title": "Lokasi Berpindah & Tidak Terprediksi",
+      "description": "Pelanggan sering mendapati lapak favorit sudah pindah lokasi atau tutup lebih awal karena hujan/stok habis tanpa pemberitahuan yang mudah dicek.",
+      "evidence_note": "Dasar perumusan masalah #1 & fitur Peta Status Real-Time + Check-in Lokasi.",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "category": "insight",
+      "tag": "Insight 02",
+      "title": "Menu & Info Pembayaran Tidak Tersedia Sebelum Datang",
+      "description": "Pembeli tidak mengetahui daftar menu terbaru, harga, atau catatan kecil seperti ketersediaan kembalian tunai dan QRIS sebelum tiba di gerobak.",
+      "evidence_note": "Dasar fitur Katalog Menu Digital, badge QRIS/Tunai, dan Catatan Penjual.",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "category": "insight",
+      "tag": "Insight 03",
+      "title": "Promosi Penjual Masih Manual & Tidak Konsisten",
+      "description": "Penjual merangkap peracik sekaligus kasir sehingga kesulitan membuat konten promosi rutin di media sosial, padahal ingin menjangkau pelanggan di luar lingkar pertemanan.",
+      "evidence_note": "Dasar Dashboard Penjual 1-Tap, Peringkat Kota, dan Komunitas Penjual.",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "category": "insight",
+      "tag": "Insight 04",
+      "title": "Kebutuhan Tampilan Ringan & Cepat Dipindai",
+      "description": "Baik pembeli saat di jalan maupun penjual saat melayani antrean membutuhkan antarmuka kontras tinggi, tombol jelas, dan langkah yang singkat.",
+      "evidence_note": "Dasar prinsip visual Kopi Link Design System (Poppins + Inter, status warna semantik).",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "category": "interview",
+      "tag": "Ringkasan Wawancara",
+      "title": "Narasumber Penjual (4 Lapak Kopi Keliling)",
+      "description": "“Kami sering pindah antara shift pagi dan sore. Kalau hujan atau susu habis terpaksa tutup cepat, tapi pelanggan baru sering datang ke lokasi lama karena hanya lihat story kemarin.”",
+      "evidence_note": "Tercatat pada lembar observasi lapangan — memicu fitur Status Hari Ini + Alasan Tutup.",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "category": "observation",
+      "tag": "Catatan Observasi",
+      "title": "Perilaku Pembeli & Kendala Kembalian",
+      "description": "Teramati beberapa pembeli menanyakan harga menu satu per satu saat antre serta kendala uang pecahan Rp100.000. Penjual membutuhkan tempat menuliskan catatan cepat seperti ‘Tidak ada kembalian untuk uang 100rb’.",
+      "evidence_note": "Diimplementasikan langsung pada banner ‘Catatan penjual’ di layar Detail Penjual & Dashboard Penjual.",
+      "sort_order": 9
+    }
+  ],
+  "personas": [
+    {
+      "id": 1,
+      "role_type": "Pembeli",
+      "name": "Raka Pratama (Persona Pembeli)",
+      "label": "Mahasiswa & Pencinta Kopi Harian",
+      "demographics": "21 Tahun · Mahasiswa · Aktif di luar ruangan",
+      "location_hours": "Area Kampus & Pusat Kota · Sore–Malam",
+      "bio": "Sering membeli kopi keliling karena harga terjangkau (Rp8.000–Rp15.000) dan rasa autentik, namun kerap kecewa saat datang ke titik mangkal yang ternyata kosong.",
+      "goals": "Menemukan lapak kopi terdekat yang pasti sedang buka, mengecek menu & harga, serta melihat ulasan pembeli lain sebelum berangkat.",
+      "pain_points": "Tidak tahu jadwal pindah lapak, informasi media sosial sering tertimbun, dan tidak tahu apakah lapak menerima QRIS.",
+      "key_needs": "Peta pin interaktif berstatus warna, filter jarak & buka sekarang, katalog menu lengkap, dan fitur Favorit + Notifikasi.",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "role_type": "Penjual",
+      "name": "Dinda (Persona Penjual — More Coffee)",
+      "label": "Barista & Pengelola Lapak Gerobak",
+      "demographics": "21 Tahun · Penjual Kopi Keliling · Pengguna QRIS",
+      "location_hours": "Depan Gacoan / Area Kuliner · 09.00–21.00",
+      "bio": "Melayani puluhan pelanggan remaja dan pekerja setiap hari dengan menu andalan Butterscotch dan Kopi Susu Aren, namun belum memiliki kanal digital khusus lapak.",
+      "goals": "Memperbarui status buka/tutup/pindah dalam hitungan detik, menampilkan katalog menu baru, dan meningkatkan peringkat serta kepercayaan pembeli.",
+      "pain_points": "Sibuk meracik sehingga tak sempat update promosi rutin, sering kehabisan kembalian uang besar, dan sulit mengabarkan perubahan jadwal.",
+      "key_needs": "Dashboard penjual ringkas dengan tombol status 1-tap, form catatan pelanggan, kelola menu cepat, jadwal mingguan, dan komunitas penjual.",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "role_type": "Penjual",
+      "name": "Suprapto (Persona Penjual — Kopi Saujana)",
+      "label": "Pemilik Usaha Kopi Keliling Dua Shift",
+      "demographics": "42 Tahun · UMKM Mandiri · Dua Titik Mangkal",
+      "location_hours": "Shift Pagi (08.00–16.00) & Sore (18.00–21.00)",
+      "bio": "Berpindah titik mangkal antara pagi dan sore sehingga pelanggan setia sering hanya menemukan lapaknya secara kebetulan saat lewat.",
+      "goals": "Menjadikan jadwal dan titik mangkal selalu transparan bagi pelanggan lama maupun baru tanpa harus mahir teknologi rumit.",
+      "pain_points": "Cuaca hujan mendadak, keterbatasan waktu promosi, dan antarmuka aplikasi konvensional yang terlalu rumit.",
+      "key_needs": "Pengaturan jadwal mingguan sederhana, tombol perbarui lokasi cepat, serta tampilan teks besar dengan kontras tinggi.",
+      "sort_order": 3
+    }
+  ],
+  "defineItems": [
+    {
+      "id": 1,
+      "kind": "problem_statement",
+      "code": "PS-01",
+      "title": "Ketidakpastian Lokasi & Status Lapak Pembeli",
+      "description": "Pelanggan kopi keliling seperti mahasiswa dan pekerja muda memerlukan cara cepat untuk mengetahui lokasi mangkal, status buka/tutup, dan katalog menu secara real-time, agar mereka tidak membuang waktu mendatangi lokasi kosong.",
+      "meta_info": "Prioritas Utama · Dampak Tinggi",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "kind": "problem_statement",
+      "code": "PS-02",
+      "title": "Hambatan Pembaruan Operasional Penjual UMKM",
+      "description": "Penjual kopi keliling yang bekerja mandiri memerlukan alat pengelolaan lapak yang ringkas (1-tap status, catatan cepat, menu & jadwal), agar dapat menjangkau pelanggan baru tanpa mengganggu kecepatan meracik pesanan.",
+      "meta_info": "Prioritas Utama · Dual-Role",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "kind": "hmw",
+      "code": "HMW 01",
+      "title": "Pencarian Lokasi & Status Real-Time",
+      "description": "Bagaimana kita dapat membantu pembeli mengetahui penjual kopi keliling terdekat yang sedang buka lengkap dengan jarak dan keakuratan lokasinya secara instan?",
+      "meta_info": "Mengarah ke: Peta Pin Warna & Fitur Check-in Konfirmasi Lokasi",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "kind": "hmw",
+      "code": "HMW 02",
+      "title": "Transparansi Menu, Harga & Catatan Lapak",
+      "description": "Bagaimana kita dapat menyajikan katalog menu, harga, metode pembayaran (QRIS/Tunai), dan catatan operasional penjual agar mudah dipindai sebelum pelanggan datang?",
+      "meta_info": "Mengarah ke: Layar Detail Penjual, Detail Menu & Banner Catatan",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "kind": "hmw",
+      "code": "HMW 03",
+      "title": "Operasional Penjual 1-Tap & Komunitas",
+      "description": "Bagaimana kita dapat memudahkan penjual memperbarui status Buka/Tutup/Pindah, mengelola menu/jadwal, dan berbagi informasi antarpenjual dalam satu antarmuka sederhana?",
+      "meta_info": "Mengarah ke: Dashboard Penjual, Kelola Menu, Jadwal & Komunitas",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "kind": "priority",
+      "code": "P1 · Quick Win",
+      "title": "Peta Penjual Real-Time & Status Warna Semantik",
+      "description": "Menampilkan pin lokasi aktif dengan indikator warna hijau (Buka), merah (Tutup), dan kuning (Pindah) + filter cepat jarak 500m & rating.",
+      "meta_info": "Impact: Sangat Tinggi · Effort: Sedang",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "kind": "priority",
+      "code": "P2 · Core Value",
+      "title": "Detail Penjual, Katalog Menu & Check-in Lokasi",
+      "description": "Halaman profil lapak terpadu berisi status, QRIS/Tunai, catatan penjual, katalog menu berfoto, ulasan, dan tombol verifikasi check-in di lokasi.",
+      "meta_info": "Impact: Sangat Tinggi · Effort: Sedang",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "kind": "priority",
+      "code": "P3 · Retention",
+      "title": "Dashboard Penjual 1-Tap, Jadwal & Komunitas",
+      "description": "Memberdayakan penjual mengelola status + alasan tutup, lokasi mangkal, menu, jadwal mingguan, statistik, serta ruang berbagi kabar komunitas.",
+      "meta_info": "Impact: Tinggi · Effort: Terukur",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "kind": "affinity",
+      "code": "Klaster A",
+      "title": "Lokasi & Jam Operasional",
+      "description": "Titik mangkal berpindah pagi/sore, ketergantungan cuaca, kebutuhan info buka/tutup real-time, dan rute tercepat.",
+      "meta_info": "8 Temuan Lapangan",
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "kind": "affinity",
+      "code": "Klaster B",
+      "title": "Katalog Menu & Transaksi",
+      "description": "Harga terjangkau (Rp8rb–Rp15rb), varian favorit (Butterscotch, Aren, Americano), dukungan QRIS vs kendala kembalian tunai.",
+      "meta_info": "7 Temuan Lapangan",
+      "sort_order": 10
+    },
+    {
+      "id": 11,
+      "kind": "affinity",
+      "code": "Klaster C",
+      "title": "Kepercayaan & Promosi",
+      "description": "Promosi Instagram Story cepat tenggelam, ulasan mulut ke mulut tinggi, butuh peringkat & verifikasi keberadaan lapak.",
+      "meta_info": "6 Temuan Lapangan",
+      "sort_order": 11
+    },
+    {
+      "id": 12,
+      "kind": "affinity",
+      "code": "Klaster D",
+      "title": "Operasional & Komunitas Penjual",
+      "description": "Penjual kerja solo, butuh kontrol cepat 1 tangan, manajemen stok habis, dan saling berbagi info keramaian antarpenjual.",
+      "meta_info": "5 Temuan Lapangan",
+      "sort_order": 12
+    },
+    {
+      "id": 13,
+      "kind": "journey",
+      "code": "Tahap 1 · Ingin Ngopi",
+      "title": "Mencari Info Lapak Aktif",
+      "description": "Aksi: Buka media sosial atau langsung berkeliling. Pain Point: Story kedaluwarsa, tidak tahu lapak buka atau tutup.",
+      "meta_info": "Peluang: Beranda + Peta status real-time",
+      "sort_order": 13
+    },
+    {
+      "id": 14,
+      "kind": "journey",
+      "code": "Tahap 2 · Memilih Lapak",
+      "title": "Membandingkan Jarak, Menu & Ulasan",
+      "description": "Aksi: Menebak menu & jarak terdekat. Pain Point: Harga dan ketersediaan QRIS baru diketahui saat sudah sampai.",
+      "meta_info": "Peluang: Kartu rekomendasi + Detail Penjual lengkap",
+      "sort_order": 14
+    },
+    {
+      "id": 15,
+      "kind": "journey",
+      "code": "Tahap 3 · Menuju Lokasi",
+      "title": "Navigasi & Konfirmasi Keberadaan",
+      "description": "Aksi: Menuju titik mangkal. Pain Point: Khawatir penjual baru saja bergeser ke titik lain.",
+      "meta_info": "Peluang: Layar Rute + Konfirmasi Lokasi & Check-in",
+      "sort_order": 15
+    },
+    {
+      "id": 16,
+      "kind": "journey",
+      "code": "Tahap 4 · Setelah Membeli",
+      "title": "Memberi Ulasan & Menyimpan Favorit",
+      "description": "Aksi: Selesai transaksi dan pulang. Pain Point: Tidak ada pengingat saat lapak favorit buka kembali esok hari.",
+      "meta_info": "Peluang: Tulis Ulasan, Peringkat & Notifikasi Favorit",
+      "sort_order": 16
+    },
+    {
+      "id": 17,
+      "kind": "competitor",
+      "code": "Kompetitor 01",
+      "title": "Aplikasi Delivery Besar (GoFood / GrabFood)",
+      "description": "Kelebihan: Ekosistem luas & pembayaran terintegrasi. Kekurangan: Mensyaratkan alamat tetap, komisi tinggi untuk UMKM gerobak, dan antarmuka padat fitur non-kopi.",
+      "meta_info": "Celah Kopi Link: Fokus kopi keliling berpindah tanpa komisi berat",
+      "sort_order": 17
+    },
+    {
+      "id": 18,
+      "kind": "competitor",
+      "code": "Kompetitor 02",
+      "title": "Google Maps",
+      "description": "Kelebihan: Navigasi akurat & ulasan publik. Kekurangan: Tidak mendukung status pindah/buka-tutup dinamis per jam bagi gerobak keliling, tidak ada catatan stok/kembalian.",
+      "meta_info": "Celah Kopi Link: Pin dinamis + status 1-tap + check-in komunitas",
+      "sort_order": 18
+    },
+    {
+      "id": 19,
+      "kind": "competitor",
+      "code": "Kompetitor 03",
+      "title": "Instagram Story / WhatsApp",
+      "description": "Kelebihan: Gratis & dekat dengan pelanggan lama. Kekurangan: Informasi hilang dalam 24 jam, tidak bisa difilter berdasarkan jarak terdekat, sulit ditemukan pelanggan baru.",
+      "meta_info": "Celah Kopi Link: Katalog permanen, filter jarak 500m & peringkat kota",
+      "sort_order": 19
+    }
+  ],
+  "ideateItems": [
+    {
+      "id": 1,
+      "kind": "dot_voting",
+      "code": "IDE-01",
+      "title": "Peta Pin Semantik (Buka / Tutup / Pindah) + Filter Jarak",
+      "description": "Menampilkan pin warna langsung di beranda & halaman peta agar pembeli dapat memindai status seluruh penjual sekitar dalam < 3 detik.",
+      "votes": 14,
+      "linked_hmw": "HMW 01",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "kind": "dot_voting",
+      "code": "IDE-02",
+      "title": "Konfirmasi Lokasi & Check-in Komunitas",
+      "description": "Memungkinkan pembeli yang berada di lokasi mengonfirmasi ‘Iya, masih di sini’ atau ‘Tidak, sudah pindah’ untuk menjaga keakuratan data peta.",
+      "votes": 12,
+      "linked_hmw": "HMW 01",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "kind": "dot_voting",
+      "code": "IDE-03",
+      "title": "Dashboard Penjual 1-Tap + Alasan Tutup & Catatan Cepat",
+      "description": "Kontrol status Buka/Tutup/Pindah sekali tekan lengkap dengan chip alasan (‘Karena cuaca’, ‘Stok habis’) dan papan catatan untuk pembeli.",
+      "votes": 11,
+      "linked_hmw": "HMW 03",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "kind": "dot_voting",
+      "code": "IDE-04",
+      "title": "Katalog Menu Digital, Detail Rasa & Tag Pembayaran",
+      "description": "Menampilkan foto minuman, harga, badge ‘Baru’/‘Habis’, serta label QRIS & Tunai agar transaksi di gerobak lebih lancar.",
+      "votes": 10,
+      "linked_hmw": "HMW 02",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "kind": "dot_voting",
+      "code": "IDE-05",
+      "title": "Peringkat Kota, Favorit + Notifikasi & Komunitas Penjual",
+      "description": "Meningkatkan retensi pembeli melalui leaderboard lapak terpopuler & alert buka lapak favorit, serta ruang diskusi sesama penjual.",
+      "votes": 8,
+      "linked_hmw": "HMW 03",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "kind": "decision",
+      "code": "KEPUTUSAN 01",
+      "title": "Pemisahan Visual Peran Pembeli vs Penjual",
+      "description": "Hasil diskusi kelompok memilih membedakan tombol aksi utama Pembeli menggunakan Espresso Primary (#6F452B) dan Penjual menggunakan Golden Caramel Secondary (#E6A520) agar pengguna yang memiliki dua peran tidak pernah keliru mode.",
+      "votes": 14,
+      "linked_hmw": "HMW 03",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "kind": "decision",
+      "code": "KEPUTUSAN 02",
+      "title": "Fokus pada Penemuan & Kunjungan Langsung (Bukan Delivery)",
+      "description": "Berdasarkan rumusan masalah UMKM gerobak, fitur keranjang ongkir dieliminasi agar alur tetap ringan dan cepat: Cari → Cek Status & Menu → Rute & Check-in.",
+      "votes": 12,
+      "linked_hmw": "HMW 01 & 02",
+      "sort_order": 7
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 1,
+      "phase": "empathize",
+      "slot_key": "empathize_board",
+      "title": "Papan Riset Empathize & Wawancara Pengguna",
+      "subtitle": "FigJam / Dokumentasi Wawancara & Observasi",
+      "caption": "Dokumentasi hasil wawancara dan observasi terhadap pengguna dan pelaku usaha kopi keliling (identitas responden disamarkan).",
+      "next_phase_impact": "Temuan kesulitan lokasi pindah dan minimnya katalog menu menjadi bahan utama penyusunan Affinity Mapping & Problem Statement pada fase Define.",
+      "embed_url": "",
+      "image_url": "",
+      "external_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "phase": "define",
+      "slot_key": "define_affinity_cjm",
+      "title": "Affinity Mapping, User Persona & Customer Journey Map",
+      "subtitle": "Sintesis Riset & Analisis Kompetitor",
+      "caption": "Pengelompokan pain points ke 4 klaster inti, pemetaan perjalanan pembeli dari keinginan membeli hingga pasca-transaksi, dan perbandingan kompetitor.",
+      "next_phase_impact": "Menghasilkan 2 Problem Statement prioritas dan 3 pertanyaan How Might We (HMW) sebagai arah eksplorasi solusi di fase Ideate.",
+      "embed_url": "",
+      "image_url": "",
+      "external_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "phase": "ideate",
+      "slot_key": "ideate_crazy8",
+      "title": "HMW, Brainstorming & Crazy 8's",
+      "subtitle": "Eksplorasi Ide Cepat & Dot Voting",
+      "caption": "Sesi eksplorasi cepat untuk memunculkan beragam alternatif tata letak peta, kartu penjual, dan kontrol status penjual sebelum disaring lewat dot voting.",
+      "next_phase_impact": "Ide dengan suara terbanyak diterjemahkan langsung ke struktur User Flow dan wireframe berketelitian rendah.",
+      "embed_url": "",
+      "image_url": "",
+      "external_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "phase": "ideate",
+      "slot_key": "ideate_sketches",
+      "title": "Sketsa Desain & Low-Fidelity Wireframe",
+      "subtitle": "Eksplorasi Tata Letak Awal",
+      "caption": "Sketsa awal penempatan elemen peta, daftar rekomendasi, detail lapak, dan dashboard penjual sebelum masuk tahap visual.",
+      "next_phase_impact": "Memvalidasi hierarki informasi sehingga layar utama tidak terasa padat sebelum dibangun menjadi komponen UI Kit.",
+      "embed_url": "",
+      "image_url": "",
+      "external_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "phase": "prototype",
+      "slot_key": "proto_userflow",
+      "title": "User Flow & Information Architecture",
+      "subtitle": "Arsitektur Dual-Role (Pembeli & Penjual)",
+      "caption": "Pemetaan lengkap alur autentikasi, eksplorasi pembeli (4 tab bawah), hingga pengelolaan lapak penjual (4 tab bawah) yang mencakup 67 state layar.",
+      "next_phase_impact": "Menjadi cetak biru navigasi yang memastikan setiap tombol dan transisi pada High-Fidelity Prototype terhubung tanpa jalan buntu.",
+      "embed_url": "",
+      "image_url": "",
+      "external_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "phase": "prototype",
+      "slot_key": "proto_uikit",
+      "title": "Kopi Link Design System & UI Kit",
+      "subtitle": "Palet Warna 50–900, Poppins + Inter & Komponen",
+      "caption": "Sistem desain terpadu langsung dari file Figma PROTOTYPE mencakup 5 skala warna (Primary, Secondary, Success, Danger, Neutral), skala tipografi, spacing/radius, ikon, tombol, form input, kartu penjual, dan bottom bar.",
+      "next_phase_impact": "Menjaga konsistensi visual di seluruh 67 layar prototipe serta mempercepat proses revisi pasca Usability Testing.",
+      "embed_url": "https://embed.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&embed-host=share",
+      "image_url": "",
+      "external_url": "https://www.figma.com/design/2MlW6agivki54PGkBCuqyu/PROTOTYPE?node-id=0-1&t=CmBk3eAUutF64QC2-1",
+      "sort_order": 6
+    }
+  ],
+  "scenarioSteps": [
+    {
+      "id": 1,
+      "flow_group": "pembeli",
+      "step_number": 1,
+      "screen_title": "Onboarding & Masuk",
+      "screen_image_url": "/screens/01-onboarding.svg",
+      "user_action": "Pengguna baru melihat proposisi nilai Kopi Link lalu mengetuk 'Lanjut' atau 'Lewati' menuju layar masuk.",
+      "design_rationale": "Visual bersih dengan tipografi Poppins bold dan tombol Espresso (#6F452B) langsung mengomunikasikan fungsi utama tanpa beban teks berlebih.",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "flow_group": "pembeli",
+      "step_number": 2,
+      "screen_title": "Beranda Pembeli",
+      "screen_image_url": "/screens/07-beranda-pembeli.svg",
+      "user_action": "Membuka beranda, melihat mini-map pin warna penjual aktif, rekomendasi populer, dan daftar penjual di sekitar.",
+      "design_rationale": "Menempatkan peta dan kartu berstatus Buka (hijau) / Tutup (merah) di lipatan pertama memangkas jumlah klik untuk mengetahui lapak aktif.",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "flow_group": "pembeli",
+      "step_number": 3,
+      "screen_title": "Peta Penjual Interaktif",
+      "screen_image_url": "/screens/10-peta-penjual.svg",
+      "user_action": "Memperbesar peta untuk membandingkan posisi pin penjual di sekitar lalu mengetuk pin More Coffee.",
+      "design_rationale": "Kartu ringkasan mengambang (bottom sheet) mempertahankan konteks peta sehingga pembeli dapat berpindah antar-pin tanpa kehilangan orientasi lokasi.",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "flow_group": "pembeli",
+      "step_number": 4,
+      "screen_title": "Detail Penjual & Menu",
+      "screen_image_url": "/screens/11-detail-penjual.svg",
+      "user_action": "Memeriksa status Buka, badge QRIS/Tunai, catatan penjual, katalog menu (Butterscotch, Kopi Susu Aren), dan ulasan.",
+      "design_rationale": "Banner ‘Catatan penjual’ ditempatkan di atas katalog untuk menjawab temuan observasi terkait info kembalian & kondisi stok secara proaktif.",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "flow_group": "pembeli",
+      "step_number": 5,
+      "screen_title": "Konfirmasi Lokasi & Check-in",
+      "screen_image_url": "/screens/15-konfirmasi-lokasi.svg",
+      "user_action": "Setibanya di lokasi, pembeli melakukan verifikasi keberadaan lapak ('Iya, masih di sini' / 'Tidak, sudah pindah').",
+      "design_rationale": "Tombol kontras semantik Hijau vs Merah memudahkan verifikasi 1 detik sekaligus membangun keakuratan peta berbasis komunitas.",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "flow_group": "pembeli",
+      "step_number": 6,
+      "screen_title": "Check-in Berhasil",
+      "screen_image_url": "/screens/16-checkin-berhasil.svg",
+      "user_action": "Menerima umpan balik instan bahwa lokasi terverifikasi dan dapat langsung menuju 'Tulis ulasan'.",
+      "design_rationale": "Feedback visual positif (ikon centang Matcha #1B7F45) menutup loop skenario dengan kepuasan dan mendorong kontribusi ulasan.",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "flow_group": "penjual",
+      "step_number": 1,
+      "screen_title": "Dashboard Penjual",
+      "screen_image_url": "/screens/25-dashboard-penjual.svg",
+      "user_action": "Penjual mengubah status Buka/Tutup/Pindah dalam 1 tap, memilih alasan tutup jika perlu, dan mengirim catatan pelanggan.",
+      "design_rationale": "Menggunakan aksen Golden Caramel (#E6A520) untuk membedakan mode penjual secara instan serta menampilkan ringkasan 120 Ulasan, #1 Peringkat, dan 3 Menu.",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "flow_group": "penjual",
+      "step_number": 2,
+      "screen_title": "Kelola & Tambah Menu",
+      "screen_image_url": "/screens/29-kelola-menu.svg",
+      "user_action": "Mengubah status ketersediaan menu atau menambahkan menu baru langsung dari satu layar ringkas.",
+      "design_rationale": "Form tambah menu berada tepat di bawah daftar aktif sehingga penjual tidak perlu berpindah banyak layar saat memperbarui stok di tengah jam sibuk.",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "flow_group": "penjual",
+      "step_number": 3,
+      "screen_title": "Atur Jadwal Mingguan",
+      "screen_image_url": "/screens/33-jadwal.svg",
+      "user_action": "Mengaktifkan/menonaktifkan hari jualan dan menyinkronkan jam serta titik mangkal per hari.",
+      "design_rationale": "Toggle per hari meminimalkan kesalahan input jadwal dan langsung tampil pada halaman Jadwal Penjual di sisi pembeli.",
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "flow_group": "penjual",
+      "step_number": 4,
+      "screen_title": "Komunitas Penjual",
+      "screen_image_url": "/screens/36-komunitas.svg",
+      "user_action": "Berbagi informasi titik ramai, cuaca, atau kabar bahan baku bersama sesama penjual kopi keliling.",
+      "design_rationale": "Memperkuat ekosistem UMKM lokal dengan antarmuka feed ringan yang tetap selaras dengan tipografi dan palet Kopi Link.",
+      "sort_order": 10
+    }
+  ],
+  "testTasks": [
+    {
+      "id": 1,
+      "task_name": "Onboarding & Login (Pembeli / Penjual)",
+      "status": "Berhasil",
+      "completion_rate": "100% (5/5)",
+      "notes": "Alur pemilihan peran langsung dipahami",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "task_name": "Mencari Lapak Aktif via Beranda & Peta",
+      "status": "Berhasil",
+      "completion_rate": "100% (5/5)",
+      "notes": "Pin warna hijau/merah sangat membantu pemindaian cepat",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "task_name": "Melihat Detail Penjual, Menu & Catatan",
+      "status": "Berhasil",
+      "completion_rate": "100% (5/5)",
+      "notes": "Informasi QRIS/Tunai & harga terbaca jelas",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "task_name": "Melakukan Konfirmasi Lokasi (Check-in)",
+      "status": "Berhasil",
+      "completion_rate": "100% (5/5)",
+      "notes": "Tombol konfirmasi intuitif dan feedback jelas",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "task_name": "Update Status Lapak, Alasan Tutup & Kelola Menu",
+      "status": "Berhasil",
+      "completion_rate": "100% (5/5)",
+      "notes": "Setelah revisi alasan tutup & konfirmasi hapus, tidak ada keraguan",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "task_name": "Mengatur Jadwal Mingguan & Keluar Akun",
+      "status": "Berhasil",
+      "completion_rate": "100% (5/5)",
+      "notes": "Dialog konfirmasi keluar mencegah logout tak sengaja",
+      "sort_order": 6
+    }
+  ],
+  "testRevisions": [
+    {
+      "id": 1,
+      "title": "Penambahan Pilihan Alasan Tutup & Papan Catatan Penjual",
+      "finding_source": "Temuan Uji #1 · Responden Penjual & Pembeli",
+      "before_desc": "Status lapak hanya menampilkan sakelar Buka/Tutup generik tanpa keterangan penyebab atau info kembalian uang tunai.",
+      "after_desc": "Menambahkan segmented control Buka/Tutup/Pindah, chip alasan cepat (‘Karena cuaca’, ‘Libur biasa’, ‘Stok habis’), dan form ‘Catatan untuk pelanggan’ langsung di Dashboard Penjual.",
+      "before_image_url": "/screens/25-dashboard-penjual.svg",
+      "after_image_url": "/screens/11-detail-penjual.svg",
+      "revision_status": "implemented",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "title": "Dialog Konfirmasi pada Aksi Destruktif (Keluar Akun & Hapus Menu)",
+      "finding_source": "Temuan Uji #2 · Pencegahan Error (Error Prevention)",
+      "before_desc": "Tombol ‘Keluar’ pada Profil dan ‘Hapus menu’ sebelumnya langsung mengeksekusi tanpa peringatan konfirmasi.",
+      "after_desc": "Menambahkan modal overlay konfirmasi dengan tombol sekunder netral (‘Batal’) dan tombol bahaya semantik Merah (‘Keluar’ / ‘Hapus’) untuk mencegah kesalahan ketuk.",
+      "before_image_url": "/screens/20-profil.svg",
+      "after_image_url": "/screens/24-dialog-keluar.svg",
+      "revision_status": "implemented",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "title": "Notifikasi Push Radius Otomatis Saat Lapak Favorit Membuka Gerobak",
+      "finding_source": "Usulan Pengembangan Lanjutan · Masukan Responden #4",
+      "before_desc": "Saat ini pengguna membuka tab Favorit untuk mengecek pembaruan status lapak favorit secara manual.",
+      "after_desc": "Usulan perbaikan fase berikutnya: menambahkan pengaturan radius jarak (mis. 500m / 1km) pada halaman Pengaturan Notifikasi untuk memicu push alert otomatis saat penjual favorit berstatus Buka.",
+      "before_image_url": "/screens/17-favorit-notifikasi.svg",
+      "after_image_url": "/screens/10-peta-penjual.svg",
+      "revision_status": "proposed",
+      "sort_order": 3
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": 1,
+      "reviewer_name": "Tim Reviewer Internal",
+      "reviewer_role": "Peer Review TRPL",
+      "phase_focus": "Prototype",
+      "rating": 5,
+      "comment": "Konsistensi warna Kopi Link Design System (Espresso & Golden Caramel) antara prototipe Figma dan website portofolio sangat kuat. Alur Pembeli dan Penjual mudah diikuti.",
+      "created_at": "2026-12-16 09:29:22"
+    }
+  ]
+}
